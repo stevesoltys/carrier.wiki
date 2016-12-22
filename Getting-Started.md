@@ -1,4 +1,3 @@
-#  Getting Started
 There are a few things you need to do in order to get Carrier up and running. They are documented below.
 
 ### 1. Clone the git repository
