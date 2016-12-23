@@ -12,3 +12,8 @@ There are a few things you need to do in order to get Carrier up and running. Th
 - Install [Apache Tomcat](https://tomcat.apache.org/).
 - You'll need to allow binding to port 25 on startup. A solution for Debian-based distros can be found [here](https://stackoverflow.com/questions/23272666/tomcat7-bind-to-port-80-fails-in-ubuntu-14-04lts?answertab=votes#tab-top).
 - Another option is binding to another port and using iptables to redirect the traffic: `iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 2525 -j REDIRECT --to-port 25`.
+- Create a configuration directory. This application looks for configuration files in `$HOME/.config/carrier`. For example, for one using Debian and Tomcat 7, this would be `/home/tomcat7/.config/carrier`.
+
+### 4. Configure the application
+- Create a keystore within the configuration directory: `keytool -genkey -keystore /home/tomcat7/.config/carrier/keystore -keyalg RSA`. It is necessary to create and link a keystore to this application for TLS support. 
+- Create a configuration file: `touch /home/tomcat7/.config/carrier/config.json`. Take a look at [the example in the README](https://github.com/stevesoltys/carrier).
