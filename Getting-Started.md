@@ -15,7 +15,7 @@ There are a few things you need to do in order to get Carrier up and running. Th
 
 - You'll need to allow binding to port 25 on startup. A solution for Debian-based distros can be found [here](https://stackoverflow.com/questions/23272666/tomcat7-bind-to-port-80-fails-in-ubuntu-14-04lts?answertab=votes#tab-top).
 
-- Another option is binding to another port and using iptables to redirect the traffic: `iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 2525 -j REDIRECT --to-port 25`.
+- Another option is binding to another port and using iptables to redirect the traffic: `iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 25 -j REDIRECT --to-port 2525`.
 
 ### 4. Configure the application
 - Create a configuration directory. This application looks for configuration files in `$HOME/.config/carrier`. For example, for one using Debian and Tomcat 7, this would be `/home/tomcat7/.config/carrier`.
