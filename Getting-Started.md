@@ -22,4 +22,4 @@ There are a few things you need to do in order to get Carrier up and running. Th
 
 - Create a keystore within the configuration directory: `keytool -genkey -keystore /home/tomcat7/.config/carrier/keystore -keyalg RSA`. It is necessary to create and link a keystore to this application for TLS support. 
 
-- Create a configuration file: `touch /home/tomcat7/.config/carrier/config.json`. Take a look at [the example in the README](https://github.com/stevesoltys/carrier).
+- Create a configuration file: `touch /home/tomcat7/.config/carrier/config.json`. Take a look at [the example in the README](https://github.com/stevesoltys/carrier#configuration).
