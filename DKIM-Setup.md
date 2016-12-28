@@ -27,7 +27,7 @@ For the value of this record, paste in this:
 v=DKIM1;g=*;k=rsa;p=...;s=email;t=s
 ```
 
-The value of the generated public key should be placed in the `p` attribute. You can get this value by viewing `public.pem`, which was generated previously, in your favorite text editor.
+The value of the generated public key should be placed in the `p=...` attribute (instead of the three dots). You can get this value by viewing `public.pem`, which was generated previously, in your favorite text editor.
 
 
 ### Edit the configuration file
