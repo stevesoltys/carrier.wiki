@@ -31,4 +31,6 @@ The last step is to add a TXT record to the DNS for your domain.
 
 An example can be seen below:
 
-`myselector._domainkey IN TXT "v=DKIM1;k=rsa;p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC80AuLYrnSMTeaNFdad2oKzSkxrfh/XqoorabM7BMwKGggEB8FBo5s1cduW1l4Z5vrQknTZQDLJHzx0CYa9WU5/wqdUuylvPOclKTM46Ln5/xavXXRXyAuqhubu11Vzrrbz5pq2kRQkxCj6SGlitXqCCJKmm/qkVte7tENEsQAvQIDAQAB;"`
+```
+myselector._domainkey IN TXT "v=DKIM1;k=rsa;p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC80AuLYrnSMTeaNFdad2oKzSkxrfh/XqoorabM7BMwKGggEB8FBo5s1cduW1l4Z5vrQknTZQDLJHzx0CYa9WU5/wqdUuylvPOclKTM46Ln5/xavXXRXyAuqhubu11Vzrrbz5pq2kRQkxCj6SGlitXqCCJKmm/qkVte7tENEsQAvQIDAQAB;"
+```
