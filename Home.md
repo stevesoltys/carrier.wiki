@@ -25,7 +25,7 @@ There are a few things you need to do in order to get Carrier up and running. Th
 - Create a configuration file: `touch /home/tomcat7/.config/carrier/config.json`. Take a look at [the example in the README](https://github.com/stevesoltys/carrier#configuration).
 
 ### 5. Configure DKIM
-- This section is optional, but also **highly recommended** if you plan on using your personal domain name. If you don't have a personal domain name, you can skip this section.
+- This section is optional, but also **highly recommended** if you plan on using your personal domain name. If you don't have a personal domain name and wish to use your actual IP address, you can skip this section.
 
 - Check out the [separate guide](https://github.com/stevesoltys/carrier/wiki/DKIM-Setup) for configuring DKIM. 
 
