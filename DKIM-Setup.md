@@ -2,7 +2,7 @@
 
 To set this up with Carrier, we will need to generate a public and private key that other mail servers can use to verify the mail coming from our client is actually associated with the domain that we say it's from. Once we generate these two keys, we add the local path of the private key to Carrier's configuration file and put the public key in a DNS record for our domain.
 
-## Create the encryption keys
+### Create the encryption keys
 
 The first thing we need to do is create a standard public and private key pair using [OpenSSL](https://www.openssl.org/):
 
@@ -16,7 +16,7 @@ Since [JavaMail](https://en.wikipedia.org/wiki/JavaMail) will only accept a [DER
 - `openssl rsa -in private.pem -out public.pem -pubout -outform PEM`
 
 
-## Create the DNS record
+### Create the DNS record
 The next step is to add a TXT record to the DNS for your domain. For the record name, use `mail._domainkey` where `mail` is the name of your selector. You can name this whatever you want. There is also a [naming style guide](https://www.emailarchitect.net/domainkeys/doc/html/selector.htm).
 
 
@@ -27,7 +27,7 @@ v=DKIM1;g=*;k=rsa;p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC5/q1xQrtq5qUKHoFJmqYP
 The value of the generated public key should be placed in the `p` attribute. You can get this value by viewing `public.pem`, which was generated previously, in your favorite text editor.
 
 
-## Edit the configuration file
+### Edit the configuration file
 This guide assumes you have already gotten to the DKIM step in [the getting started guide](https://github.com/stevesoltys/carrier/wiki#4-configure-the-application).
 
 The final step is to edit the configuration file. You should add the path to the DKIM private key file and the name of the domain selector that you chose. The domain attribute is also required, but that's already necessary just to run this application. Here's an example of the four attributes and their values in the client block:
