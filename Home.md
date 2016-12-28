@@ -27,4 +27,4 @@ There are a few things you need to do in order to get Carrier up and running. Th
 ### 5. Configure DKIM
 - This section is optional, but also **highly recommended** if you plan on using your personal domain name. If you don't have a personal domain name, you can skip this section.
 
-- Check out the [separate guide](https://github.com/stevesoltys/carrier/wiki/DKIM-Setup) for configuring [DKIM](https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) support. 
+- Check out the [separate guide](https://github.com/stevesoltys/carrier/wiki/DKIM-Setup) for configuring DKIM. 
