@@ -6,12 +6,12 @@ To set this up with Carrier, we will need to generate a public and private key t
 
 The first thing we need to do is create a standard public and private key pair using [OpenSSL](https://www.openssl.org/):
 
-#### 1. Private key
+### 1. Private key
 - `openssl genrsa -out private.pem 1024 -outform PEM`
 
 Since [JavaMail](https://en.wikipedia.org/wiki/JavaMail) will only accept a [DER encoded private key](https://en.wikipedia.org/wiki/X.690#DER_encoding), you'll need to convert it:
 - `openssl pkcs8 -topk8 -nocrypt -in private.pem -out private.der -outform der`
 
-#### 2. Public key
+### 2. Public key
 - `openssl rsa -in private.pem -out public.pem -pubout -outform PEM`
 
