@@ -15,13 +15,16 @@ Since [JavaMail](https://en.wikipedia.org/wiki/JavaMail) will only accept a [DER
 #### Public key
 - `openssl rsa -in private.pem -out public.pem -pubout -outform PEM`
 
+
 ## Create a domain selector
 TODO
+
 
 ## Edit the configuration file
 This guide assumes you have already gotten to the DKIM step in [the getting started guide](https://github.com/stevesoltys/carrier/wiki#4-configure-the-application).
 
 Edit the configuration file. You should add the path to the DKIM private key file and the name of the domain selector that you chose. The [configuration guide](https://github.com/stevesoltys/carrier/wiki/Configuration) has more information on where to put these values.
+
 
 ## Add the DNS record
 The last step is to add a TXT record to the DNS for your domain.
