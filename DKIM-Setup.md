@@ -17,7 +17,7 @@ Since [JavaMail](https://en.wikipedia.org/wiki/JavaMail) will only accept a [DER
 
 
 ## Create the DNS record
-The next step is to add a TXT record to the DNS for your domain. For the record name, use `mail._domainkey` where `mail` is the name of your selector. You can name this whatever you want. There is also a [naming style guide]().
+The next step is to add a TXT record to the DNS for your domain. For the record name, use `mail._domainkey` where `mail` is the name of your selector. You can name this whatever you want. There is also a [naming style guide](https://www.emailarchitect.net/domainkeys/doc/html/selector.htm).
 
 
 ```
