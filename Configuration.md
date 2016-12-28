@@ -2,7 +2,7 @@ By default, Carrier will look for a JSON configuration file in your home directo
 
 For one using Debian and Tomcat 7, this would be `/home/tomcat7/.config/carrier`.
 
-Here's a working example using [DKIM](https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) and [STARTTLS](https://en.wikipedia.org/wiki/Opportunistic_TLS):
+Here's a working example using [DKIM](https://github.com/stevesoltys/carrier/wiki/DKIM-Setup) and [STARTTLS](https://en.wikipedia.org/wiki/Opportunistic_TLS):
 
 ```json
 {
