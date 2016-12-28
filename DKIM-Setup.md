@@ -17,7 +17,7 @@ Since [JavaMail](https://en.wikipedia.org/wiki/JavaMail) will only accept a [DER
 
 
 ## Create the DNS record
-The last step is to add a TXT record to the DNS for your domain. For the record name, use `mail._domainkey` where `mail` is the name of your selector. You can name this whatever you want. There is also a [naming style guide]().
+The next step is to add a TXT record to the DNS for your domain. For the record name, use `mail._domainkey` where `mail` is the name of your selector. You can name this whatever you want. There is also a [naming style guide]().
 
 
 ```
@@ -30,7 +30,7 @@ The value of the generated public key should be placed in the `p` attribute. You
 ## Edit the configuration file
 This guide assumes you have already gotten to the DKIM step in [the getting started guide](https://github.com/stevesoltys/carrier/wiki#4-configure-the-application).
 
-Edit the configuration file. You should add the path to the DKIM private key file and the name of the domain selector that you chose. The domain attribute is also required, but that's already necessary just to run this application. Here's an example of the four attributes and their values in the client block:
+The final step is to edit the configuration file. You should add the path to the DKIM private key file and the name of the domain selector that you chose. The domain attribute is also required, but that's already necessary just to run this application. Here's an example of the four attributes and their values in the client block:
 
 ```json
 "client": {
