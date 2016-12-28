@@ -23,3 +23,8 @@ There are a few things you need to do in order to get Carrier up and running. Th
 - Create a keystore within the configuration directory: `keytool -genkey -keystore /home/tomcat7/.config/carrier/keystore -keyalg RSA`. It is necessary to create and link a keystore to this application for TLS support. 
 
 - Create a configuration file: `touch /home/tomcat7/.config/carrier/config.json`. Take a look at [the example in the README](https://github.com/stevesoltys/carrier#configuration).
+
+### 5. Configure DKIM
+- This section is optional, but also **highly recommended** if you plan on using your personal domain name. If you don't have a personal domain name, you can skip this section.
+
+- Check out the separate guide for configuring [DKIM](https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) support. 
