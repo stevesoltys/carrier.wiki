@@ -30,4 +30,4 @@ There are a few things you need to do in order to get Carrier up and running. Th
 - Check out the [separate guide](https://github.com/stevesoltys/carrier/wiki/DKIM-Setup) for configuring DKIM. 
 
 ### 6. Deploy the server
-TODO
+- TODO
