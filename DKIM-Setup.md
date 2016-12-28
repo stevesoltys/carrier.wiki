@@ -4,7 +4,7 @@ To set this up with Carrier, we will need to generate a public and private key t
 
 ### Create the encryption keys
 
-The first thing we need to do is create a standard public and private key pair using [OpenSSL](https://www.openssl.org/):
+The first thing you'll need to do is create a standard public and private key pair using [OpenSSL](https://www.openssl.org/):
 
 #### Private key
 - `openssl genrsa -out private.pem 1024 -outform PEM`
