@@ -24,7 +24,7 @@ The next step is to add a TXT record to the DNS for your domain. For the record 
 
 For the value of this record, paste in this:
 ```
-v=DKIM1;g=*;k=rsa;p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC5/q1xQrtq5qUKHoFJmqYPxdt1tqDAvoZ7AxwUndV/7O0akdm2PWCE1eWcL20hNwQeZv6PqxYVxQIB3yEqd4HcXf87S42s3paSpmTbQDNawf0OItG1i+zLIFe7NhV4KDyW1PU37op5GwHMRAL1dY57itYWK0Ycj33PTW5K4nY39QIDAQAB;s=email;t=s
+v=DKIM1;g=*;k=rsa;p=...;s=email;t=s
 ```
 
 The value of the generated public key should be placed in the `p` attribute. You can get this value by viewing `public.pem`, which was generated previously, in your favorite text editor.
