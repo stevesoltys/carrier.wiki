@@ -1,0 +1,1 @@
+[DKIM](https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) is used to prevent domain spoofing, and will prevent your mail from being sent to spam or even flat out rejected by whichever mail server it is being sent to.
