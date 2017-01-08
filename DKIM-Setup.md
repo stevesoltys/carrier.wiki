@@ -2,6 +2,8 @@
 
 To set this up with Carrier, we will need to generate a public and private key that other mail servers can use to verify that the mail coming from our client is actually associated with our domain. Once we generate these two keys, we add the local path of the private key to Carrier's configuration file and put the public key in a DNS record for our domain.
 
+This guide assumes you have already progressed to the DKIM step in [the getting started guide](https://github.com/stevesoltys/carrier/wiki#4-configure-the-application).
+
 ### Create the encryption keys
 
 The first thing you'll need to do is create a standard public and private key pair using [OpenSSL](https://www.openssl.org/):
@@ -39,8 +41,6 @@ The value of the generated public key should be placed in the `p=...` attribute 
 
 
 ### Edit the configuration file
-This guide assumes you have already gotten to the DKIM step in [the getting started guide](https://github.com/stevesoltys/carrier/wiki#4-configure-the-application).
-
 The final step is to edit the configuration file. You should add the path to the DKIM private key file and the name of the domain selector that you chose. The domain attribute is also required, but that's already necessary just to run this application. Here's an example of the four attributes and their values in the client block:
 
 ```json
