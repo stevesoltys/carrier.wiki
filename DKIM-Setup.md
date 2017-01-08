@@ -18,7 +18,7 @@ openssl pkcs8 -topk8 -nocrypt -in private.pem -out private.der -outform der
 
 You should move the generated key to your Carrier configuration directory:
 ```
-mv private.pem /home/tomcat7/.config/carrier/dkim.pem
+mv private.der /home/tomcat7/.config/carrier/dkim.der
 ```
 
 #### Public key
