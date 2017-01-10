@@ -60,4 +60,4 @@ We're done! Let's create a masked address:
 ```
 Where `server.mydomain.com` is the address of your Tomcat instance and `username`/`password` are the credentials of an account you created in the configuration file.
 
-If everything worked out correctly, mail sent to `test@yourdomain.com` should now redirect to `john.doe@gmail.com`!
+If everything worked out correctly, mail sent to test@yourdomain.com should now redirect to john.doe@gmail.com.
