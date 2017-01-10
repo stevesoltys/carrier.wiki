@@ -58,6 +58,6 @@ We're done! Let's create a masked address:
 ```
 # curl -u username:password http://server.mydomain.com:8080/carrier/create\?address\=test@yourdomain.com\&destination\=john.doe@gmail.com
 ```
-Where `server.mydomain.com` is the address of your Tomcat instance.
+Where `server.mydomain.com` is the address of your Tomcat instance and `username`/`password` are the credentials of an account you created in the configuration file.
 
 If everything worked out correctly, mail sent to `test@yourdomain.com` should now redirect to `john.doe@gmail.com`!
