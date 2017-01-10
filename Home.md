@@ -1,4 +1,4 @@
-There are a few things you need to do in order to get Carrier up and running. They are documented below. Please note that this guide is meant for use with a Debian-based Linux distribution. This guide will be updated in the future to support more than one operating system.
+There are a few things you need to do in order to get Carrier up and running. They are documented below. Please note that this guide is meant for use with a Debian-based Linux distribution. This Wiki will be updated in the future to support more than one operating system.
 
 ### 1. Configure the database
 Install [PostgreSQL](https://www.postgresql.org/). Once it's running, create a database called `carrier`.
