@@ -36,7 +36,7 @@ This section is optional, but also **highly recommended** if you plan on using y
 
 Check out the [separate guide](https://github.com/stevesoltys/carrier/wiki/DKIM-Setup) for configuring DKIM. 
 
-### 5. Deploy the server
+### 5. Deploy the application
 The final step is to deploy the project to your running Tomcat instance. Make sure you have [Git](https://git-scm.com/) and [Gradle](https://gradle.org/) installed.
 
 First, clone the git repository:
