@@ -10,22 +10,22 @@ The first thing you'll need to do is create a standard public and private key pa
 
 #### Private key
 ```
-openssl genrsa -out private.pem 1024 -outform PEM
+# openssl genrsa -out private.pem 1024 -outform PEM
 ```
 
 Since [JavaMail](https://en.wikipedia.org/wiki/JavaMail) will only accept a [DER encoded private key](https://en.wikipedia.org/wiki/X.690#DER_encoding), you'll need to convert it:
 ```
-openssl pkcs8 -topk8 -nocrypt -in private.pem -out private.der -outform der
+# openssl pkcs8 -topk8 -nocrypt -in private.pem -out private.der -outform der
 ```
 
 You should move the generated key to your Carrier configuration directory:
 ```
-mv private.der /home/tomcat7/.config/carrier/dkim.der
+# mv private.der /home/tomcat7/.config/carrier/dkim.der
 ```
 
 #### Public key
 ```
-openssl rsa -in private.pem -out public.pem -pubout -outform PEM
+# openssl rsa -in private.pem -out public.pem -pubout -outform PEM
 ```
 
 
